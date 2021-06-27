@@ -15,8 +15,8 @@ Reason being, expenses can then be tied to a single controller if it needed repl
 
 Purchases have statuses they can be set as...
 
-```For Sale``` means it is ready for sale, and can appear in the [[Stock List]]
-```Held``` means the person holding this item does not want to sell it at present
-```Requires Repair``` means the item needs repair
-```Written Off``` means this purchase is beyond repair, either lost, or now has no value, 
-```Bought Out``` means there is an active [[buyout]] against the purchase
+- ```For Sale``` means it is ready for sale, and can appear in the [[Stock List]]
+- ```Held``` means the person holding this item does not want to sell it at present
+- ```Requires Repair``` means the item needs repair
+- ```Written Off``` means this purchase is beyond repair, either lost, or now has no value, 
+- ```Bought Out``` means there is an active [[buyout]] against the purchase
