@@ -6,7 +6,7 @@ For example,
 - [[Account]] B has to buy a new part for the item which costs £5. He now also has an expense of £5.00 and Accounts A and B have a 50% share. 
 
 
-On Sale, the item will pay back £5 to [[account]] A and B before any [[profits]] are split
+On Sale, the item will pay back £5 to [[account]] A and B before any [[profit]]s are split
 
 Expenses are paid back straight away in the event of a [[buyout]]
 
