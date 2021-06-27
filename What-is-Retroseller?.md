@@ -13,3 +13,5 @@ Sometimes they both sell their own things and repair their own things. Thus the 
 - Basic connection to multiple eBay Accounts used for selling
 - Produce reports on Profit / Loss on stock items sold
 
+
+RetroSeller is very much based on gentlemens agreements
