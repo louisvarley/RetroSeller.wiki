@@ -1,0 +1,1 @@
+Profit share, is the amount each account gets from the [[profit amount]]
