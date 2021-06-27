@@ -7,8 +7,8 @@ RetroSeller will check for any sales on these accounts where the ```Custom SKU``
 
 For Example
 
-```342``` as a custom SKU is the item being sold has the Purchase ID 342 on RetroSeller
-```342,345,346``` as a custom SKU if items 342,345,346 were all sold together
+- ```342``` as a custom SKU is the item being sold has the Purchase ID 342 on RetroSeller
+- ```342,345,346``` as a custom SKU if items 342,345,346 were all sold together
 
 eBay intergration will see this and automatically create a sale, when the items have sold, adding in the sale amount, fee amount and maintaining a status. 
 
