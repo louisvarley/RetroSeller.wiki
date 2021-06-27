@@ -1,0 +1,1 @@
+Profit Amount is the [[Net Amount]] minus every [[account]]s expenses
