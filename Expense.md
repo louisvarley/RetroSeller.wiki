@@ -11,3 +11,5 @@ On Sale, the item will pay back £5 to [[account]] A and B before any [[profits]
 Expenses are paid back straight away in the event of a [[buyout]]
 
 It is possible for time spent on repair rather than a monetry value can be added to ensure a certain "time expense" is given. 
+
+Expenses should not include things like Packaging costs. They can however include things such as fuel costs for collecting items for sale, or if an sale was delivered directly to a customer. 
