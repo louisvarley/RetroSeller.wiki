@@ -1,3 +1,4 @@
+
 Help and Guides
 
 Introduction
@@ -8,10 +9,10 @@ Introduction
 
 What is a...
 
-[[User]]
-[[Account]]
-[[Purchase]]
-[[Expense]]
-[[Sale]]
-[[Buyout]]
-[[eBay Intergration]]
+- [[User]]
+- [[Account]]
+- [[Purchase]]
+- [[Expense]]
+- [[Sale]]
+- [[Buyout]]
+- [[eBay Intergration]]
