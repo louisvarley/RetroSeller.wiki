@@ -1,0 +1,1 @@
+Gross amount is the total a buyer actually paid for a sale. Before any deducations for Fees, Postage Costs, Expenses etc
