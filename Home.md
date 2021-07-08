@@ -38,8 +38,8 @@ This means that changing an expense from day 1 will effect the rolling balance a
 - [[Report]]
 
 ### Examples
-[[Purchase and Sale Example]] flow through RetroSeller
-[[Purchase and Buyout Example]] flow through RetroSeller
+- [[Purchase and Sale Example]] flow through RetroSeller
+- [[Purchase and Buyout Example]] flow through RetroSeller
 
 ### How To
 - [[I bought something and i want to add to RetroSeller ]]
