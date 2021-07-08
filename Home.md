@@ -1,8 +1,5 @@
 
-
-Help and Guides
-
-Introduction
+### Introduction
 
 RetroSeller is a Web Application i created to manage a small business / hobby venture.
 
@@ -23,13 +20,13 @@ Thus the purpose of RetroSeller is...
   - Allow withdrawl of funds from this pool
   - Keep notes of both Sales and Purchases for future reference
   - Basic connection to multiple eBay Accounts used for selling
-   - Produce reports on Profit / Loss on stock items sold
+  - Produce reports on Profit / Loss on stock items sold
 
 RetroSeller is very much based on gentlemens agreements and no formal validation or auditing is performed. 
 It's designed to work almost as a running total (how this will effect long term performance i don't want to imagine)
 This means that changing an expense from day 1 will effect the rolling balance at day 80. 
 
-What is a...
+### What is a
 
 - [[User]]
 - [[Account]]
@@ -38,4 +35,10 @@ What is a...
 - [[Sale]]
 - [[Buyout]]
 - [[eBay Intergration]]
-- [[Reports]]
+- [[Report]]
+
+### Scenarios
+- [[I bought something and i want to add to RetroSeller ]]
+- [[I sold something on Retroseller and want to add the sale ]]
+- [[I want to add an expense to a purchase already on RetroSeller ]]
+- [[I want to check the eBay details for a sale]]
