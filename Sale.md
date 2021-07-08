@@ -5,4 +5,4 @@ A sale has a [[Gross amount]] which is the total the customer paid including pos
 Fees for the sale are calculated using the [[vendor]]s which have been selected, however they can be manually adjusted 
 
 
-Sales only are shown on [[account]] balances when their status is in the ```Complete``` status
+Sales only are shown on [[account]] balances when their status is in the ```Paid``` status
