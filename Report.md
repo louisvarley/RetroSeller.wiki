@@ -15,7 +15,7 @@ The last entry on the report will be your current balance
 
 The following transaction types can appear on a report. Generally a ```PAY_IN``` is debit and ```PAY_OUT``` is a credit
 
-```PROFIT_PAY_OUT``` This is when an item is sold, and this is the profit you made (as a share)
-```EXPENSE_PAY_OUT``` This is when an item is sold, and this is your expenses being paid back
-```BUYOUT_PAY_OUT``` This is when another account bought out an item and your expenses are paid back
-```BUYOUT_PAY_IN``` This is when you bought out an item, and are paying expenses to other accounts from your balance
+- ```PROFIT_PAY_OUT``` This is when an item is sold, and this is the profit you made (as a share)
+- ```EXPENSE_PAY_OUT``` This is when an item is sold, and this is your expenses being paid back
+- ```BUYOUT_PAY_OUT``` This is when another account bought out an item and your expenses are paid back
+- ```BUYOUT_PAY_IN``` This is when you bought out an item, and are paying expenses to other accounts from your balance
