@@ -26,9 +26,6 @@ RetroSeller is very much based on gentlemens agreements and no formal validation
 It's designed to work almost as a running total (how this will effect long term performance i don't want to imagine)
 This means that changing an expense from day 1 will effect the rolling balance at day 80. 
 
-### Examples
-[[Purchase and Sale Example]] flow through RetroSeller
-
 ### What is a
 
 - [[User]]
@@ -40,7 +37,11 @@ This means that changing an expense from day 1 will effect the rolling balance a
 - [[eBay Intergration]]
 - [[Report]]
 
-### Scenarios
+### Examples
+[[Purchase and Sale Example]] flow through RetroSeller
+[[Purchase and Buyout Example]] flow through RetroSeller
+
+### How To
 - [[I bought something and i want to add to RetroSeller ]]
 - [[I sold something on Retroseller and want to add the sale ]]
 - [[I want to add an expense to a purchase already on RetroSeller ]]
