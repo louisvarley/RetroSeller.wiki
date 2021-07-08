@@ -26,8 +26,8 @@ RetroSeller is very much based on gentlemens agreements and no formal validation
 It's designed to work almost as a running total (how this will effect long term performance i don't want to imagine)
 This means that changing an expense from day 1 will effect the rolling balance at day 80. 
 
-### An Example
-[[Example]] of a flow of a purchase through RetroSeller
+### Examples
+[[Purchase and Sale Example]] flow through RetroSeller
 
 ### What is a
 
